@@ -3,7 +3,7 @@ import { Geist, Geist_Mono, Michroma } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Navbar } from "./components/navbar";
-
+import { Analytics } from "@vercel/analytics/next";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -48,7 +48,10 @@ export default function RootLayout({
           </header>
 
           {/* Main content needs a top margin/padding so it doesn't hide under the fixed navbar */}
-          <main className="flex-grow pt-20">{children}</main>
+          <main className="flex-grow pt-20">
+            {children}
+            <Analytics />
+          </main>
         </ThemeProvider>
       </body>
     </html>

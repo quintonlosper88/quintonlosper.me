@@ -16,10 +16,10 @@ export const Navbar = () => {
               About
             </a>
             <a
-              href="#projects"
+              href="../projects/"
               className="hover:text-amber-500 transition-colors"
             >
-              Projects
+              Project Gallery
             </a>
             <a
               href="#contact"
